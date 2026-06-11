@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 宠物生活记录",
+  "description": "一款温馨简洁的宠物生活记录应用，帮您轻松管理爱宠日记、健康状况与日常消费统计。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
